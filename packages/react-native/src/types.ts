@@ -171,6 +171,8 @@ export type PostHogSessionReplayConfig = {
   /**
    * Enable masking of all text and text input fields.
    * The project setting can also turn this on. It never turns it off.
+   * Older `@posthog/react-native-plugin` versions and `posthog-react-native-session-replay`
+   * ignore the project setting.
    *
    * @default true
    */
@@ -178,6 +180,8 @@ export type PostHogSessionReplayConfig = {
   /**
    * Enable masking of all images to a placeholder.
    * The project setting can also turn this on. It never turns it off.
+   * Older `@posthog/react-native-plugin` versions and `posthog-react-native-session-replay`
+   * ignore the project setting.
    *
    * @default true
    */
